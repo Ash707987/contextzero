@@ -1,0 +1,6 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ContextZero • Quick start</title>
+<style>body{color:#f1f3fa;background:#10151b;max-width:900px;margin:7vh auto;padding:0 6%;font:18px/1.6 system-ui}a,small,strong{color:#56E0B9}small{letter-spacing:.15em}h1{font-size:clamp(38px,10vw,100px);letter-spacing:-.065em;line-height:1;margin:5vh 0 2vh}p{color:#bbc4cf;max-width:670px;font-size:1.25em}pre{border:1px solid #39434d;padding:24px;white-space:pre-wrap;overflow-wrap:anywhere;background:#171e26;border-radius:12px;font:16px/1.8 monospace}span{animation:show .5s both;display:block}@keyframes show{from{opacity:0;transform:translateY(6px)}}@media(prefers-reduced-motion:reduce){span{animation:none}}</style>
+<small>RUST / LOCAL CLI</small><h1>ContextZero</h1><p>Compress noisy tool output with a Rust log filter, Tree-sitter outlines and a local MCP server.</p>
+<pre><strong>$ printf "ok\nok\nERROR missing env\n" | contextzero --tokens</strong>
+<span style="animation-delay:0.35s">[x2] ok</span><span style="animation-delay:0.8s">ERROR missing env</span></pre>
+<small>ILLUSTRATIVE SESSION</small><h2>Install from source</h2><pre>cargo install --locked --git https://github.com/Ash707987/contextzero</pre><a href="https://github.com/Ash707987/contextzero#readme">Usage, tests and limitations →</a></html>
