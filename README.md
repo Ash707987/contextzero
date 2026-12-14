@@ -38,6 +38,10 @@ Add this entry to an MCP client's server configuration after installing the exec
 
 The stdio server exposes reduce_log(text, lines) for supplied text up to 8 MiB. It runs no shell commands. For savings before text reaches a model, pipe commands through the CLI at the source. The MCP tool cannot recover tokens already spent.
 
+## Install a release
+
+Download the executable for your operating system and architecture together with SHA256SUMS.txt from the same release. Compare the file digest with its entry before running. Linux and macOS users can run `shasum -a 256 FILE`, then `chmod +x FILE`. On Windows, use `Get-FileHash FILE -Algorithm SHA256` in PowerShell. Rename the verified executable to `contextzero` (keep .exe on Windows) and put it on your PATH.
+
 ## Development
 
 Run `cargo test --locked --release` from the repository root. Open [docs/index.html](docs/index.html) locally for a visual quick start.
